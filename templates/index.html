@@ -7,7 +7,7 @@
   <meta name="description" content="$description">
   <title>Damien Christian Heiser · After Hours on GitHub</title>
   <link rel="icon" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=$stylesheet_version">
   <script type="module" src="assets/site.js"></script>
 </head>
 <body id="top">
@@ -15,7 +15,7 @@
   <canvas id="nocturne-stage" aria-hidden="true"></canvas>
   <header class="masthead">
     <div class="topbar">
-      <a href="#top" class="station">DAMIEN HEISER / AFTER HOURS</a>
+      <a href="https://damienheiser.com/" class="station">DAMIEN HEISER / AFTER HOURS</a>
       <a id="map-toggle" href="#navigation" aria-label="First Light — open navigation">FIRST LIGHT</a>
     </div>
     <div class="signature" role="img" aria-label="Damien"></div>
@@ -29,6 +29,12 @@
         <a href="$readme_url">Profile README</a>
       </nav>
     </article>
+    <nav class="rooms" id="afterhours" aria-label="Explore the live After Hours board at damienheiser.com">
+      <p class="rooms-site"><a href="https://damienheiser.com/">damienheiser.com / After Hours</a></p>
+      <a class="room pleasures" href="https://damienheiser.com/private-pleasures"><span>Private Pleasures</span></a>
+      <a class="room turntable" href="https://damienheiser.com/earth"><span>Terrestrial Turntable</span></a>
+      <a class="room pretentions" href="https://damienheiser.com/professional-pretentions"><span>Professional Pretentions</span></a>
+    </nav>
     <section class="directory" id="projects" aria-labelledby="projects-title">
       <header class="directory-head">
         <p class="path"><a href="https://github.com/$login">github.com/$login</a></p>
@@ -43,12 +49,6 @@
       $sections
       <p id="empty" hidden>No matching repositories. <button type="button" id="clear">Clear filter</button></p>
     </section>
-    <nav class="rooms" id="afterhours" aria-label="Explore the live After Hours board at damienheiser.com">
-      <p class="rooms-site"><a href="https://damienheiser.com/">damienheiser.com / After Hours</a></p>
-      <a class="room pleasures" href="https://damienheiser.com/private-pleasures"><span>Private Pleasures</span></a>
-      <a class="room turntable" href="https://damienheiser.com/earth"><span>Terrestrial Turntable</span></a>
-      <a class="room pretentions" href="https://damienheiser.com/professional-pretentions"><span>Professional Pretentions</span></a>
-    </nav>
   </main>
   <footer>
     <p class="signoff spectrum">PLEASURE ALWAYS<br>© $year DAMIEN CHRISTIAN HEISER</p>
@@ -61,12 +61,13 @@
       <div class="map-graph">
         <a class="map-node origin" href="#top">First Light</a>
         <div class="branches">
-          <a class="map-node" href="#profile">Introduction</a>
-          <a class="map-node" href="#projects">GitHub projects</a>
-          <a class="map-node" href="#afterhours">After Hours</a>
+          <a class="map-node" href="https://damienheiser.com/private-pleasures">Private Pleasures</a>
+          <a class="map-node" href="https://damienheiser.com/earth">Terrestrial Turntable</a>
+          <a class="map-node" href="https://damienheiser.com/professional-pretentions">Professional Pretentions</a>
         </div>
       </div>
     </div>
+    <nav class="map-shortcuts" aria-label="On this page"><a href="#profile">Introduction</a><a href="#projects">GitHub projects</a></nav>
   </dialog>
 </body>
 </html>

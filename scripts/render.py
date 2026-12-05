@@ -2,6 +2,7 @@
 import json
 import re
 from datetime import date
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 from string import Template
@@ -67,6 +68,7 @@ def render(profile):
                         f'<ul class="repo-list">{rows}</ul></section>')
     template = Template((ROOT / "templates/index.html").read_text())
     return template.substitute(
+        stylesheet_version=sha256((ROOT / "assets/site.css").read_bytes()).hexdigest()[:12],
         description="Damien Christian Heiser’s GitHub projects and open-source contributions.",
         rule="━──╴ · ─╶ " * 20, sparks="  ·    ·  " * 20,
         intro=intro_html(profile["intro_markdown"]), readme_url=github_url(profile["readme_url"]),
